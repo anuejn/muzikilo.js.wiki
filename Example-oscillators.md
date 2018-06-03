@@ -26,3 +26,10 @@ const crunch = (f) => {
     return sin(this["osc"+f] += 1/44100 * 2 * PI * f * saw(f*0.508)) 
 }
 ```
+
+8-bit-like sine
+```js
+const chip_sine = (f) => {
+    return Math.floor((sine(f) * 4)) / 4
+}
+```
