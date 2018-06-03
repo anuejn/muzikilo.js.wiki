@@ -1,29 +1,29 @@
 Sine wave
 ```js
-const sine = (f) => {
-    return sin(this["sine"+f] += 1/44100 * 2 * PI * f) 
+const sine = (name, f) => {
+    return sin(this["sine_" + name] += 1/44100 * 2 * PI * f) 
 }
 ```
 
 Saw wave
 ```js
-const saw = (f) => {
-    return this["saw"+f] = (this["saw"+f] + 1/44100 * f)%1
+const saw = (name, f) => {
+    return this["saw_" + name] = (this["saw_" + name] + 1/44100 * f) % 1
 }
 ```
 
 Square wave
 ```js
-const square = (f) => {
-    var v = (this["square"+f] = this["square"+f] + 1/44100 * f) % 1
+const square = (name, f) => {
+    var v = (this["square_" +  name] = this["square_" + name] + 1/44100 * f) % 1
     return v > 0.5 ? 1 : 0
 }
 ```
 
 Sine modulated with detuned (octave lower) saw
 ```js
-const crunch = (f) => {
-    return sin(this["osc"+f] += 1/44100 * 2 * PI * f * saw(f*0.508)) 
+const crunch = (name, f) => {
+    return sin(this["crunch_" + name] += 1/44100 * 2 * PI * f * saw(f * 0.508)) 
 }
 ```
 
