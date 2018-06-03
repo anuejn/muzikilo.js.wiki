@@ -27,9 +27,12 @@ const crunch = (f) => {
 }
 ```
 
-8-bit-like sine
+8-bit-like sine and saw
 ```js
-const chip_sine = (f) => {
-    return Math.floor((sine(f) * 4)) / 4
+const chip_x = (osc, f) => {
+    return Math.floor((osc(f) * 5)) / 5
 }
+
+const chip_sine = chip_x.bind(this, sine)
+const chip_saw = chip_x.bind(this, saw)
 ```
