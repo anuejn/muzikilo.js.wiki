@@ -1,6 +1,6 @@
 Get the frequency of a midi note.
 ```js
-const freq = noteNumber => pow(2, (noteNumber-69) / 12) * 440
+const freq = noteNumber => pow(2, (noteNumber - 69) / 12) * 440
 ```
 
 Get a simple chord for a midi note (needs sine)
