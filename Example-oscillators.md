@@ -1,3 +1,10 @@
+Sine wave
+```
+const sine = (f) => {
+    return sin(this["sine"+f] += 1/44100 * 2 * PI * f) 
+}
+```
+
 Saw wave
 ```
 const saw = (f) => {
