@@ -1,5 +1,5 @@
 Welcome to the muzikilo.js wiki!
-Have A look at the pages on the left and let the inspiration flow ;).
+Have A look at the pages on the right and let the inspiration flow ;).
 Moreover, you are very welcome to add your own compositions to the gists list or contribute usefull code snippets or techniques.
 
 ## Gists
