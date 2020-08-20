@@ -1,0 +1,25 @@
+## "Chiptune Yolo", @anuejn, Aug 20, 2020
+```
+this.rel_t += 1 / 44100 * knobs.speed * 10
+const n_tel = n => this.rel_t % n / n
+
+
+const base_base = [0, 4, 6, 7][floor(n_tel(64 * 4) * 4)]
+const base = [60, 65, 58, 70][floor(n_tel(64) * 4)] + base_base
+const dist = (name, sample) => Math.abs(sample * 10 * knobs[name + "dist"]) > 1 ? 1 : sample * 10 * knobs[name + "dist"]
+const patterns = {
+    0: "x_x_x___",
+    4: "x___x___",
+    6: "x_x_x_xx",
+    7: "x_xxxxxx",
+}
+
+const freq = noteNumber => Math.pow(2, (noteNumber-69) / 12) * 440
+
+return (
+    + dist("beat", random() * (1 - n_tel(1)) * (patterns[base_base][floor(n_tel(8) * 8)] === "x" ? 1 : 0) * knobs.beat_volume)
+    + dist("melody", sin(t * TAU * freq([0, 4, 6, 7][floor(n_tel(8) * 4)] + base))) * knobs.melody_volume * ((1 - n_tel(1)) / 2 + 0.5)
+    + dist("bass", sin(t * TAU * freq(base - 12))) * knobs.bass_volume * ((1 - n_tel(16)))
+)
+
+```
