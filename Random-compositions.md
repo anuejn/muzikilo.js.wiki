@@ -1,5 +1,11 @@
 ## "Chiptune Yolo", [@anuejn](https://github.com/anuejn), Aug 20, 2020
 ```javascript
+const random () => Math.random() * 2 - 1;
+const {sin, floor} = Math;
+const TAU = 2 * Math.PI;
+this.t += 1/44100;
+const t = this.t;
+
 this.rel_t += 1 / 44100 * knobs.speed * 10
 const n_tel = n => this.rel_t % n / n
 
