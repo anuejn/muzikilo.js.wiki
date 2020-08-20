@@ -1,5 +1,5 @@
-## "Chiptune Yolo", @anuejn, Aug 20, 2020
-```
+## "Chiptune Yolo", [@anuejn](https://github.com/anuejn), Aug 20, 2020
+```javascript
 this.rel_t += 1 / 44100 * knobs.speed * 10
 const n_tel = n => this.rel_t % n / n
 
