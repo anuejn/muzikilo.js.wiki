@@ -1,6 +1,6 @@
 ## "Chiptune Yolo", [@anuejn](https://github.com/anuejn), Aug 20, 2020
 ```javascript
-const random () => Math.random() * 2 - 1;
+const = random () => Math.random() * 2 - 1;
 const {sin, floor} = Math;
 const TAU = 2 * Math.PI;
 this.t += 1/44100;
